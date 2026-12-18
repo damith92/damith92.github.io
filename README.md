@@ -1,31 +1,62 @@
-A Github Pages template for academic websites. This was forked (then detached) by [Stuart Geiger](https://github.com/staeiou) from the [Minimal Mistakes Jekyll Theme](https://mmistakes.github.io/minimal-mistakes/), which is © 2016 Michael Rose and released under the MIT License. See LICENSE.md.
+# Damith Senadeera
 
-I think I've got things running smoothly and fixed some major bugs, but feel free to file issues or make pull requests if you want to improve the generic template / theme.
+This repository powers [damith92.github.io](https://damith92.github.io/). The profile, research and career history live in [index.html](index.html). The [GitHub Pages workflow](.github/workflows/jekyll-gh-pages.yml) builds the site with Jekyll whenever changes reach `master`.
 
-### Note: if you are using this repo and now get a notification about a security vulnerability, delete the Gemfile.lock file. 
+## Preview the site
 
-# Instructions
+Open `index.html` directly to review the page. To check downloads over HTTP, run this from the project folder in PowerShell and visit [localhost:8000](http://localhost:8000/).
 
-1. Register a GitHub account if you don't have one and confirm your e-mail (required!)
-1. Fork [this repository](https://github.com/academicpages/academicpages.github.io) by clicking the "fork" button in the top right. 
-1. Go to the repository's settings (rightmost item in the tabs that start with "Code", should be below "Unwatch"). Rename the repository "[your GitHub username].github.io", which will also be your website's URL.
-1. Set site-wide configuration and create content & metadata (see below -- also see [this set of diffs](http://archive.is/3TPas) showing what files were changed to set up [an example site](https://getorg-testacct.github.io) for a user with the username "getorg-testacct")
-1. Upload any files (like PDFs, .zip files, etc.) to the files/ directory. They will appear at https://[your GitHub username].github.io/files/example.pdf.  
-1. Check status by going to the repository settings, in the "GitHub pages" section
-1. (Optional) Use the Jupyter notebooks or python scripts in the `markdown_generator` folder to generate markdown files for publications and talks from a TSV file.
+```powershell
+py -m http.server 8000 --bind 127.0.0.1
+```
 
-See more info at https://academicpages.github.io/
+Press Ctrl+C to stop the server. This simple preview serves the main page and assets. GitHub runs Jekyll to generate redirects and the sitemap.
 
-## To run locally (not on GitHub Pages, to serve on your own computer)
+## Publish this update
 
-1. Clone the repository and made updates as detailed above
-1. Make sure you have ruby-dev, bundler, and nodejs installed: `sudo apt install ruby-dev ruby-bundler nodejs`
-1. Run `bundle clean` to clean up the directory (no need to run `--force`)
-1. Run `bundle install` to install ruby dependencies. If you get errors, delete Gemfile.lock and try again.
-1. Run `bundle exec jekyll liveserve` to generate the HTML and serve it from `localhost:4000` the local server will automatically rebuild and refresh the pages on change.
+Run these commands in the repository folder. The first two confirm that this is the intended checkout and show the files that will change.
 
-# Changelog -- bugfixes and enhancements
+```powershell
+git status --short --branch
+git remote -v
+```
 
-There is one logistical issue with a ready-to-fork template theme like academic pages that makes it a little tricky to get bug fixes and updates to the core theme. If you fork this repository, customize it, then pull again, you'll probably get merge conflicts. If you want to save your various .yml configuration files and markdown files, you can delete the repository and fork it again. Or you can manually patch. 
+The branch should be `master` and the remote should point to `damith92/damith92.github.io`. Stage the profile changes and review the summary. The command below includes the replacement of the old 404 page.
 
-To support this, all changes to the underlying code appear as a closed issue with the tag 'code change' -- get the list [here](https://github.com/academicpages/academicpages.github.io/issues?q=is%3Aclosed%20is%3Aissue%20label%3A%22code%20change%22%20). Each issue thread includes a comment linking to the single commit or a diff across multiple commits, so those with forked repositories can easily identify what they need to patch.
+```powershell
+git add -- .github/workflows/jekyll-gh-pages.yml README.md _config.yml _pages _publications index.html assets/css/profile.css assets/js/profile.js assets/fonts/inter-LICENSE.txt assets/fonts/inter-latin.woff2 images/ds.svg images/profile.jpg images/publications/avis-mamba.webp files/Damith_Senadeera_CV.pdf
+git diff --cached --stat
+git diff --cached --check
+```
+
+Once the staged list contains only the intended public files, commit and push.
+
+```powershell
+git commit -m "Refresh research profile, publications, portrait and CV"
+git push origin master
+```
+
+1. Follow the latest [GitHub Actions run](https://github.com/damith92/damith92.github.io/actions/workflows/jekyll-gh-pages.yml). A successful build and deploy updates the existing address.
+2. Check the [homepage](https://damith92.github.io/), [publications](https://damith92.github.io/publications/) and [CV](https://damith92.github.io/cv/) in a private browser window. If an old version appears, wait a few minutes and refresh with Ctrl+F5.
+3. If no deployment starts, check [Settings → Pages](https://github.com/damith92/damith92.github.io/settings/pages). Under **Build and deployment**, the source for this workflow is **GitHub Actions**. Use **Run workflow** on the Actions page for `master` to retry. See [GitHub’s Pages configuration guide](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
+4. If Git reports newer remote commits, fetch them and review the differences before integrating. Avoid force-pushing over someone else’s work.
+
+## Maintain the profile
+
+| Update | What to edit |
+| --- | --- |
+| Bio and availability | Edit the section with `id="about"` in `index.html`. When the search ends, remove the paragraph with `class="available"` and update the footer. |
+| Role or affiliation | Update the experience and education sections, the metadata at the top of the page, and the short profile in `_config.yml`. |
+| Papers | Copy an entire `<article class="paper">` block in the publications section. Give it a unique ID and update the title, authors, venue, summary and links. Use `data-first` for first-author papers. A revised preprint and its conference version share a single entry. |
+| WACV | The featured article has `id="avis-mamba"`. Once the proceedings are online, update the links and change the acceptance text to match the published record. The illustration is conceptual. |
+| Portrait | Replace `images/profile.jpg` with a square JPEG. |
+| Public CV | Export the updated Word CV as `files/Damith_Senadeera_CV.pdf`. Remove private details such as a personal mobile number from the public copy before exporting. Keep the original editable CV outside the repository. |
+| Appearance and controls | Edit `assets/css/profile.css` and `assets/js/profile.js`. The primary content works with JavaScript disabled. |
+
+For later edits, stage only the files you changed, then commit and push to `master`. For example, a publication update usually needs just `git add -- index.html`.
+
+The files in `_pages` and `_publications` preserve older URLs, including `/about/`, `/resume/`, `/cv/`, `/publications/` and the older individual paper links. Keep their target anchors when moving sections. The direct PDF path belongs to the PDF itself.
+
+## Credits
+
+This repository started from [Academic Pages](https://github.com/academicpages/academicpages.github.io), based on [Minimal Mistakes](https://github.com/mmistakes/minimal-mistakes). See [LICENSE](LICENSE). The profile uses [Inter](assets/fonts/inter-LICENSE.txt) and the existing [Font Awesome Brands](https://fontawesome.com/license/free) font.
