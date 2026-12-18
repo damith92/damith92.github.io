@@ -12,7 +12,9 @@ py -m http.server 8000 --bind 127.0.0.1
 
 Press Ctrl+C to stop the server. This simple preview serves the main page and assets. GitHub runs Jekyll to generate redirects and the sitemap.
 
-## Publish this update
+## Publish future updates
+
+For a text change, edit [index.html](https://github.com/damith92/damith92.github.io/edit/master/index.html) on GitHub and commit to `master`. GitHub Actions will publish the change. To edit locally, follow the steps below.
 
 Run these commands in the repository folder. The first two confirm that this is the intended checkout and show the files that will change.
 
@@ -21,10 +23,10 @@ git status --short --branch
 git remote -v
 ```
 
-The branch should be `master` and the remote should point to `damith92/damith92.github.io`. Stage the profile changes and review the summary. The command below includes the replacement of the old 404 page.
+The branch should be `master` and the remote should point to `damith92/damith92.github.io`. For a profile text change, stage the homepage and review the summary. If you also changed styles, figures or the public CV, add those files by name.
 
 ```powershell
-git add -- .github/workflows/jekyll-gh-pages.yml README.md _config.yml _pages _publications index.html assets/css/profile.css assets/js/profile.js assets/fonts/inter-LICENSE.txt assets/fonts/inter-latin.woff2 images/ds.svg images/profile.jpg images/publications files/Damith_Senadeera_CV.pdf
+git add -- index.html
 git diff --cached --stat
 git diff --cached --check
 ```
@@ -32,7 +34,7 @@ git diff --cached --check
 Once the staged list contains only the intended public files, commit and push.
 
 ```powershell
-git commit -m "Refresh research profile, publications, portrait and CV"
+git commit -m "Update research interests"
 git push origin master
 ```
 
@@ -46,14 +48,14 @@ git push origin master
 | Update | What to edit |
 | --- | --- |
 | Bio and availability | Edit the section with `id="about"` in `index.html`. When the search ends, remove the paragraph with `class="available"` and update the footer. |
+| Research interests | Edit `id="research"` in `index.html`. Link each topic to the corresponding publication or role using its ID, such as `href="#fusemamba"`. |
+| Workshop roles, teaching and reviewing | Edit `id="service"` in `index.html`. Link workshop roles to the organisers’ pages. |
 | Role or affiliation | Update the experience and education sections, the metadata at the top of the page, and the short profile in `_config.yml`. |
 | Papers | Copy an entire `<article class="paper">` block in the publications section. Give it a unique ID and update the title, authors, venue, summary and links. Use `data-first` for first-author papers. Save the figure in `images/publications/`. Set the image link, dimensions, alt text and caption, and point `data-source` to the PDF page with the figure. Use a single entry for a preprint and its conference version. |
-| WACV | The featured article has `id="avis-mamba"`. Once the proceedings are online, update the links and change the acceptance text to match the published record. The image is Figure 2 from the paper. |
+| WACV | The featured article has `id="avis-mamba"`. After the conference, update the highlighted sentence in the bio and the acceptance link in the article. The image is Figure 2 from the paper. |
 | Portrait | Replace `images/profile.jpg` with a square JPEG. |
 | Public CV | Export the updated Word CV as `files/Damith_Senadeera_CV.pdf`. Remove private details such as a personal mobile number from the public copy before exporting. Keep the original editable CV outside the repository. |
 | Appearance and controls | Edit `assets/css/profile.css` and `assets/js/profile.js`. The primary content works with JavaScript disabled. |
-
-For later edits, stage only the files you changed, then commit and push to `master`. For example, a publication update usually needs just `git add -- index.html`.
 
 The files in `_pages` and `_publications` preserve older URLs, including `/about/`, `/resume/`, `/cv/`, `/publications/` and the older individual paper links. Keep their target anchors when moving sections. The direct PDF path belongs to the PDF itself.
 

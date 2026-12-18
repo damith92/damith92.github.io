@@ -71,6 +71,8 @@ function highlightSection() {
   sections.forEach((section, i) => {
     if (section.getBoundingClientRect().top <= threshold) current = i;
   });
+  // On tall screens the last section can never reach the top of the viewport.
+  if (Math.ceil(window.scrollY + window.innerHeight) >= root.scrollHeight) current = sections.length - 1;
   if (links[current].hasAttribute('aria-current')) return;
   links.forEach((link, i) => {
     if (i === current) link.setAttribute('aria-current', 'location');

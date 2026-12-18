@@ -9,7 +9,7 @@
   <meta property="og:type" content="profile">
   <meta property="og:title" content="Damith Senadeera | Computer Vision &amp; Multimodal Learning">
   <meta property="og:url" content="https://damith92.github.io/">
-  <meta property="og:description" content="Research, publications and CV. Queen Mary University of London and Nilocas AI.">
+  <meta property="og:description" content="I study efficient video models, audio-visual learning and cardiac signals at Queen Mary University of London and Nilocas AI.">
   <meta property="og:image" content="https://damith92.github.io/images/profile.jpg">
   <meta property="og:image:alt" content="Damith Senadeera">
   <link rel="icon" href="images/ds.svg" type="image/svg+xml">
@@ -30,6 +30,7 @@
       "url": "https://damith92.github.io/",
       "image": "https://damith92.github.io/images/profile.jpg",
       "jobTitle": ["PhD Researcher", "Junior Research Fellow in Medical AI"],
+      "knowsAbout": ["Computer vision", "Multimodal learning", "Video understanding", "Audio-visual learning", "Medical AI"],
       "affiliation": [
         {"@type": "CollegeOrUniversity", "name": "Queen Mary University of London"},
         {"@type": "Organization", "name": "Nilocas AI"}
@@ -50,6 +51,9 @@
     <symbol id="moon" viewBox="0 0 24 24"><path d="M20.9 13.5A9 9 0 1 1 10.5 3.1a7.4 7.4 0 0 0 10.4 10.4Z"/></symbol>
     <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
     <symbol id="mic" viewBox="0 0 24 24"><rect x="8.6" y="2" width="6.8" height="13" rx="3.4"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4M9 22h6"/></symbol>
+    <symbol id="waveform" viewBox="0 0 24 24"><path d="M2 11v2m4-6v10m4-14v18m4-12v6m4-10v14m4-9v4"/></symbol>
+    <symbol id="frames" viewBox="0 0 24 24"><rect x="2" y="3" width="16" height="13" rx="2.25"/><path d="m8 7 4.5 2.5L8 12zM6 20h13.5a2.5 2.5 0 0 0 2.5-2.5V7"/></symbol>
+    <symbol id="heart" viewBox="0 0 24 24"><path d="M3 12C-.8 5.1 7.4.2 12 6.2 16.6.2 24.8 5.1 21 12L12 21l-5-5M2 12h6l2-3.5 3 7 2-3.5h6"/></symbol>
     <symbol id="up" viewBox="0 0 24 24"><path d="M12 21V3m-7 7 7-7 7 7"/></symbol>
     <symbol id="menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
     <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
@@ -60,9 +64,11 @@
       <a href="#top" class="monogram" aria-label="Damith Senadeera, home">DS<span>.</span></a>
       <nav id="navigation" aria-label="Main">
         <a href="#about" aria-current="location">About</a>
+        <a href="#research">Research</a>
         <a href="#publications">Publications</a>
         <a href="#experience">Experience</a>
         <a href="#education">Education</a>
+        <a href="#service">Service</a>
       </nav>
       <div class="controls">
         <button id="theme" class="icon-button" type="button" aria-label="Dark mode" aria-pressed="false" hidden>
@@ -84,16 +90,40 @@
       <div class="intro">
         <p class="available">Open to postdoctoral and research positions</p>
         <h1 id="name">Damith Senadeera</h1>
-        <p class="role">Final-year PhD researcher at <a href="https://www.qmul.ac.uk/deri/">Queen Mary University of London</a></p>
+        <p class="role">Final-year PhD researcher at <a href="https://www.qmul.ac.uk/">Queen Mary University of London</a></p>
       </div>
-      <img class="portrait" src="images/profile.jpg" width="400" height="400" alt="Damith Senadeera" fetchpriority="high">
-      <div class="bio">
-        <p>I work on <strong>computer vision</strong> and <strong>multimodal learning</strong>. My PhD explores efficient deep learning architectures for multimodal violence detection using video and audio. As a Junior Research Fellow at <a href="#nilocas"><strong>Nilocas AI</strong></a>, I develop multimodal deep learning models that combine heart sounds and chest vibrations to improve the accuracy of non-invasive screening for coronary artery disease.</p>
+      <div class="contact">
+        <img class="portrait" src="images/profile.jpg" width="400" height="400" alt="Damith Senadeera" fetchpriority="high">
         <div class="links social">
           <a href="mailto:d.c.senadeera@qmul.ac.uk"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg>Email</a>
           <a href="https://scholar.google.com/citations?user=ydCaHaYAAAAJ&amp;hl=en"><svg class="icon" aria-hidden="true"><use href="#cap"/></svg>Google Scholar</a>
           <a href="https://github.com/damith92"><span class="github" aria-hidden="true"></span>GitHub</a>
           <a href="https://www.linkedin.com/in/damith92/"><span class="linkedin" aria-hidden="true"></span>LinkedIn</a>
+        </div>
+      </div>
+      <div class="bio">
+        <p>I work on <strong>computer vision</strong> and <strong>multimodal learning</strong>. I’m particularly interested in how models learn which signals to trust when a recording is noisy or incomplete.</p>
+        <p>My EPSRC-funded PhD explores efficient deep learning architectures for multimodal violence detection using video and audio. I’m based at the <a href="https://www.qmul.ac.uk/deri/">Digital Environment Research Institute</a>, supervised by <a href="https://www.qmul.ac.uk/eecs/people/profiles/slabaughgreg.html">Gregory Slabaugh</a> and <a href="https://sites.google.com/view/dimitrioskollias/">Dimitrios Kollias</a>.</p>
+        <p>As a Junior Research Fellow at <a href="#nilocas">Nilocas AI</a>, I develop multimodal deep learning models that combine heart sounds and chest vibrations. My goal is to improve the accuracy of non-invasive screening for coronary artery disease.</p>
+        <p class="highlight"><svg class="icon" aria-hidden="true"><use href="#mic"/></svg><span>Our paper <a href="#avis-mamba">AViS-Mamba</a> was selected for an <strong>oral presentation at WACV 2027</strong>.</span></p>
+      </div>
+    </section>
+
+    <!-- Link each research interest to the work behind it. -->
+    <section id="research" class="section" aria-labelledby="research-heading">
+      <div class="section-head"><h2 id="research-heading">Research interests</h2></div>
+      <div class="interests">
+        <div>
+          <h3><svg class="icon" aria-hidden="true"><use href="#waveform"/></svg>Audio-visual learning</h3>
+          <p>Sound can reveal an interaction hidden from the camera, but background noise can be misleading. In <a href="#avis-mamba">AViS-Mamba</a>, we use the visual scene to guide how the model processes sound at each layer.</p>
+        </div>
+        <div>
+          <h3><svg class="icon" aria-hidden="true"><use href="#frames"/></svg>Efficient video models</h3>
+          <p>I study how to capture both fine detail and motion at low computational cost. <a href="#cue-net">CUE-Net</a> zooms in on small regions of a frame, while <a href="#fusemamba">FuseMamba-VD</a> uses state space models to track changes over time.</p>
+        </div>
+        <div>
+          <h3><svg class="icon" aria-hidden="true"><use href="#heart"/></svg>Cardiac signal analysis</h3>
+          <p>What can we learn by listening to a heartbeat and measuring the vibrations it produces? At <a href="#nilocas">Nilocas AI</a>, I examine which parts of each signal influence a model’s prediction of coronary artery disease.</p>
         </div>
       </div>
     </section>
@@ -137,7 +167,8 @@
           <p>One branch studies what appears in each frame. The other tracks motion over time. A learned gate controls how much information passes between them.</p>
           <div class="links">
             <a href="https://arxiv.org/pdf/2506.03162"><svg class="icon" aria-hidden="true"><use href="#file"/></svg>Paper</a>
-            <a href="https://github.com/damith92/FuseMamba-VD"><span class="github" aria-hidden="true"></span>Code &amp; models</a>
+            <a href="https://github.com/damith92/FuseMamba-VD"><span class="github" aria-hidden="true"></span>Code</a>
+            <a href="https://github.com/damith92/FuseMamba-VD/blob/main/MODEL_ZOO.md">Model weights<svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
             <a href="https://www.avss2026.org/programme/">Programme<svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
           </div>
         </div>
@@ -172,6 +203,7 @@
           <p>DVD contains 500 videos and 2.7 million frames. Frame-level annotations make it possible to study when a violent event starts and ends across different cameras and lighting conditions.</p>
           <div class="links">
             <a href="https://arxiv.org/pdf/2506.05372"><svg class="icon" aria-hidden="true"><use href="#file"/></svg>Paper</a>
+            <a href="https://sites.google.com/view/dimitrioskollias/databases/dvd">Dataset access<svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
           </div>
         </div>
       </article>
@@ -239,7 +271,8 @@
         <div>
           <h3>Junior Research Fellow in Medical AI</h3>
           <p class="institution"><a href="https://nilocas.com/">Nilocas AI</a>, London</p>
-          <p>I research deep learning architectures that combine acoustic and vibration signals to help detect coronary artery disease non-invasively. I study which parts of each heartbeat influence the models’ predictions and have built a reproducible pipeline to compare models, track experiments and assess signal quality.</p>
+          <p>I develop deep learning architectures for non-invasive coronary artery disease detection using acoustic and vibration signals. I segment the first and second heart sounds (S1 and S2) and use Grad-CAM to examine which parts of a recording influence each prediction.</p>
+          <p>I built a reproducible pipeline to assess signal quality, compare classical machine learning methods with deep neural networks and track experiments with DVC.</p>
         </div>
       </div>
       <div class="entry">
@@ -247,8 +280,8 @@
         <div>
           <h3>Doctoral Researcher in Computer Science</h3>
           <p class="institution">Digital Environment Research Institute, Queen Mary University of London</p>
-          <p>My EPSRC-funded PhD focuses on efficient architectures for multimodal violence detection. I use selective state space models to study how visual context can guide audio processing and how these models perform when sound is noisy or missing. I train models in PyTorch on Isambard-AI and QMUL’s Andrena cluster.</p>
-          <p>My supervisors are <a href="https://www.qmul.ac.uk/eecs/people/profiles/slabaughgreg.html">Gregory Slabaugh</a> and <a href="https://sites.google.com/view/dimitrioskollias/">Dimitrios Kollias</a>.</p>
+          <p>I design and evaluate video and audio-visual models for violence detection. I built a benchmark across four datasets, keeping training and test footage separate, and tested how well the models cope with noisy or missing audio.</p>
+          <p>I contributed to <a href="#dvd">DVD</a>, a dataset with frame-level annotations for locating the start and end of violent events. I train models in PyTorch using distributed training and mixed precision on Isambard-AI and QMUL’s Andrena cluster.</p>
         </div>
       </div>
       <details>
@@ -309,8 +342,12 @@
       </div>
     </section>
 
-    <section class="section service" aria-labelledby="service-heading">
+    <section id="service" class="section service" aria-labelledby="service-heading">
       <div class="section-head"><h2 id="service-heading">Teaching &amp; service</h2></div>
+      <div class="entry">
+        <h3>Workshop organisation</h3>
+        <p>I served as a Data Chair for the Affective &amp; Behavior Analysis in-the-Wild (ABAW) Workshop and Competition at <a href="https://affective-behavior-analysis-in-the-wild.github.io/10th/">CVPR 2026</a> and <a href="https://affective-behavior-analysis-in-the-wild.github.io/9th/">ICCV 2025</a>.</p>
+      </div>
       <div class="entry">
         <h3>Teaching</h3>
         <p>I’ve supported MSc Data Science students in deep learning and data mining labs at Queen Mary University of London.</p>
@@ -344,7 +381,7 @@
     <div class="wrap footer-inner">
       <div>
         <h2>Get in touch</h2>
-        <p>I’m based in London and welcome enquiries about postdoctoral positions, research roles and collaborations.</p>
+        <p>I’m based in London and expect to complete my PhD in 2027. I welcome enquiries about postdoctoral positions, research roles and collaborations in computer vision, multimodal learning and medical AI.</p>
         <a class="arrow-link" href="mailto:d.c.senadeera@qmul.ac.uk">d.c.senadeera@qmul.ac.uk <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
       </div>
       <a href="#top" class="arrow-link">Back to top <svg class="icon" aria-hidden="true"><use href="#up"/></svg></a>
