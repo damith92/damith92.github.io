@@ -9,7 +9,7 @@
   <meta property="og:type" content="profile">
   <meta property="og:title" content="Damith Senadeera | Computer Vision &amp; Multimodal Learning">
   <meta property="og:url" content="https://damith92.github.io/">
-  <meta property="og:description" content="I study efficient video models, audio-visual learning and cardiac signals at Queen Mary University of London and Nilocas AI.">
+  <meta property="og:description" content="My research spans multimodal deep learning, efficient computer vision, AI for health care and natural language processing.">
   <meta property="og:image" content="https://damith92.github.io/images/profile.jpg">
   <meta property="og:image:alt" content="Damith Senadeera">
   <link rel="icon" href="images/ds.svg" type="image/svg+xml">
@@ -30,7 +30,7 @@
       "url": "https://damith92.github.io/",
       "image": "https://damith92.github.io/images/profile.jpg",
       "jobTitle": ["PhD Researcher", "Junior Research Fellow in Medical AI"],
-      "knowsAbout": ["Computer vision", "Multimodal learning", "Video understanding", "Audio-visual learning", "Medical AI"],
+      "knowsAbout": ["Multimodal deep learning", "Computer vision", "Efficient AI models", "Video understanding", "AI for health care", "Natural language processing"],
       "affiliation": [
         {"@type": "CollegeOrUniversity", "name": "Queen Mary University of London"},
         {"@type": "Organization", "name": "Nilocas AI"}
@@ -54,6 +54,7 @@
     <symbol id="waveform" viewBox="0 0 24 24"><path d="M2 11v2m4-6v10m4-14v18m4-12v6m4-10v14m4-9v4"/></symbol>
     <symbol id="frames" viewBox="0 0 24 24"><rect x="2" y="3" width="16" height="13" rx="2.25"/><path d="m8 7 4.5 2.5L8 12zM6 20h13.5a2.5 2.5 0 0 0 2.5-2.5V7"/></symbol>
     <symbol id="heart" viewBox="0 0 24 24"><path d="M3 12C-.8 5.1 7.4.2 12 6.2 16.6.2 24.8 5.1 21 12L12 21l-5-5M2 12h6l2-3.5 3 7 2-3.5h6"/></symbol>
+    <symbol id="language" viewBox="0 0 24 24"><path d="M5 3h14a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H9l-6 4V5a2 2 0 0 1 2-2Z M7 8h10M7 13h6"/></symbol>
     <symbol id="up" viewBox="0 0 24 24"><path d="M12 21V3m-7 7 7-7 7 7"/></symbol>
     <symbol id="menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
     <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
@@ -114,16 +115,20 @@
       <div class="section-head"><h2 id="research-heading">Research interests</h2></div>
       <div class="interests">
         <div>
-          <h3><svg class="icon" aria-hidden="true"><use href="#waveform"/></svg>Audio-visual learning</h3>
-          <p>Sound can reveal an interaction hidden from the camera, but background noise can be misleading. In <a href="#avis-mamba">AViS-Mamba</a>, we use the visual scene to guide how the model processes sound at each layer.</p>
+          <h3><svg class="icon" aria-hidden="true"><use href="#waveform"/></svg>Multimodal Deep Learning</h3>
+          <p>I study how neural networks can use one signal to interpret another. In <a href="#avis-mamba">AViS-Mamba</a>, visual cues guide how each layer processes sound. I test how well the model detects violence when the audio is noisy or missing.</p>
         </div>
         <div>
-          <h3><svg class="icon" aria-hidden="true"><use href="#frames"/></svg>Efficient video models</h3>
-          <p>I study how to capture both fine detail and motion at low computational cost. <a href="#cue-net">CUE-Net</a> zooms in on small regions of a frame, while <a href="#fusemamba">FuseMamba-VD</a> uses state space models to track changes over time.</p>
+          <h3><svg class="icon" aria-hidden="true"><use href="#frames"/></svg>Efficient AI Models for Computer Vision</h3>
+          <p>I design models that recognise actions in video with less computation. <a href="#cue-net">CUE-Net</a> combines spatial cropping with efficient attention to capture fine details. <a href="#fusemamba">FuseMamba-VD</a> uses state space models to combine appearance and motion over time.</p>
         </div>
         <div>
-          <h3><svg class="icon" aria-hidden="true"><use href="#heart"/></svg>Cardiac signal analysis</h3>
-          <p>What can we learn by listening to a heartbeat and measuring the vibrations it produces? At <a href="#nilocas">Nilocas AI</a>, I examine which parts of each signal influence a model’s prediction of coronary artery disease.</p>
+          <h3><svg class="icon" aria-hidden="true"><use href="#heart"/></svg>AI for Health Care</h3>
+          <p>I’m interested in how AI can support non-invasive screening and how we can interpret its predictions. At <a href="#nilocas">Nilocas AI</a>, I study which patterns in heart sounds and chest vibrations help models identify signs of coronary artery disease.</p>
+        </div>
+        <div>
+          <h3><svg class="icon" aria-hidden="true"><use href="#language"/></svg>Natural Language Processing</h3>
+          <p>My <a href="https://arxiv.org/abs/2212.02924">MSc thesis on controlled text generation</a> explored how to steer the sentiment of product reviews by tuning soft prompts in T5’s encoder and decoder. I then tested whether a classifier trained on generated reviews could recognise sentiment in real ones.</p>
         </div>
       </div>
     </section>
