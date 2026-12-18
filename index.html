@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Damith Senadeera | Computer Vision &amp; Multimodal Learning</title>
-  <meta name="description" content="Damith Senadeera, PhD researcher at Queen Mary University of London and Junior Research Fellow at Nilocas AI. Research on video understanding, audio-visual learning and cardiac signals.">
+  <meta name="description" content="Damith Senadeera researches efficient multimodal deep learning for violence detection at Queen Mary University of London and non-invasive coronary artery disease detection at Nilocas AI.">
   <link rel="canonical" href="https://damith92.github.io/">
   <meta property="og:type" content="profile">
   <meta property="og:title" content="Damith Senadeera | Computer Vision &amp; Multimodal Learning">
@@ -46,6 +46,7 @@
     <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4q0 2 2 2h12q2 0 2-2v-4"/></symbol>
     <symbol id="file" viewBox="0 0 24 24"><path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9zM13 2v7h7M8 13h8m-8 4h6"/></symbol>
     <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M14 3h7v7M21 3l-7 7M3 14v7h7M3 21l7-7"/></symbol>
     <symbol id="moon" viewBox="0 0 24 24"><path d="M20.9 13.5A9 9 0 1 1 10.5 3.1a7.4 7.4 0 0 0 10.4 10.4Z"/></symbol>
     <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
     <symbol id="mic" viewBox="0 0 24 24"><rect x="8.6" y="2" width="6.8" height="13" rx="3.4"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4M9 22h6"/></symbol>
@@ -87,7 +88,7 @@
       </div>
       <img class="portrait" src="images/profile.jpg" width="400" height="400" alt="Damith Senadeera" fetchpriority="high">
       <div class="bio">
-        <p>I work on <strong>computer vision</strong> and <strong>multimodal learning</strong>. My PhD explores how video models can use sound to detect violence when the view is obstructed. As a Junior Research Fellow at <a href="#nilocas">Nilocas AI</a>, I study how heart sounds can help identify coronary artery disease.</p>
+        <p>I work on <strong>computer vision</strong> and <strong>multimodal learning</strong>. My PhD explores efficient deep learning architectures for multimodal violence detection using video and audio. As a Junior Research Fellow at <a href="#nilocas"><strong>Nilocas AI</strong></a>, I develop multimodal deep learning models that combine heart sounds and chest vibrations to improve the accuracy of non-invasive screening for coronary artery disease.</p>
         <div class="links social">
           <a href="mailto:d.c.senadeera@qmul.ac.uk"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg>Email</a>
           <a href="https://scholar.google.com/citations?user=ydCaHaYAAAAJ&amp;hl=en"><svg class="icon" aria-hidden="true"><use href="#cap"/></svg>Google Scholar</a>
@@ -108,8 +109,11 @@
       </div>
       <div class="visually-hidden" aria-live="polite" id="paper-count"></div>
       <article class="featured" id="avis-mamba" data-first>
-        <img src="images/publications/avis-mamba.webp" width="1080" height="720" alt="Concept illustration of video frames of a pedestrian crossing paired with a sound wave">
-        <div class="feature-text">
+        <a class="paper-figure" href="images/publications/avis-mamba.webp" data-source="https://arxiv.org/pdf/2604.03329#page=3">
+          <img src="images/publications/avis-mamba.webp" width="3040" height="980" alt="The video backbone steers successive audio blocks before both streams feed the final classifier.">
+          <span>Fig. 2. AViS-Mamba architecture <svg class="icon" aria-hidden="true"><use href="#expand"/></svg></span>
+        </a>
+        <div class="paper-text">
           <div class="venue">IEEE/CVF WACV 2027 <span class="oral"><svg class="icon" aria-hidden="true"><use href="#mic"/></svg>Oral</span></div>
           <h3><a href="https://arxiv.org/abs/2604.03329">AViS-Mamba: Adaptive Visual Steering of Audio State-Space Dynamics for Violence Detection</a></h3>
           <p class="authors"><strong>Damith C. Senadeera</strong>, Dimitrios Kollias, Gregory Slabaugh</p>
@@ -122,8 +126,12 @@
       </article>
 
       <article class="paper" id="fusemamba" data-first>
-        <div class="venue">IEEE AVSS 2026 <span class="oral"><svg class="icon" aria-hidden="true"><use href="#mic"/></svg>Oral</span></div>
-        <div>
+        <a class="paper-figure" href="images/publications/fusemamba-vd.webp" data-source="https://arxiv.org/pdf/2506.03162#page=3">
+          <img src="images/publications/fusemamba-vd.webp" width="2400" height="1709" loading="lazy" alt="Gated connections pass spatial information to the temporal branch. The lower panels show the bidirectional Mamba block and scanning strategies.">
+          <span>Fig. 2. FuseMamba-VD architecture <svg class="icon" aria-hidden="true"><use href="#expand"/></svg></span>
+        </a>
+        <div class="paper-text">
+          <div class="venue">IEEE AVSS 2026 <span class="oral"><svg class="icon" aria-hidden="true"><use href="#mic"/></svg>Oral</span></div>
           <h3><a href="https://arxiv.org/abs/2506.03162">FuseMamba-VD: Dual Branch VideoMamba with Gated Class Token Fusion for Violence Detection</a></h3>
           <p class="authors"><strong>Damith C. Senadeera</strong>, Awais Rauf, Shibo Li, Dimitrios Kollias, Gregory Slabaugh</p>
           <p>One branch studies what appears in each frame. The other tracks motion over time. A learned gate controls how much information passes between them.</p>
@@ -136,8 +144,12 @@
       </article>
 
       <article class="paper" id="abaw">
-        <div class="venue">ICCV Workshops 2025</div>
-        <div>
+        <a class="paper-figure" href="images/publications/abaw-annotations.jpg" data-source="https://openaccess.thecvf.com/content/ICCV2025W/ABAW/papers/Kollias_From_Emotions_to_Violence_Multimodal_Fine-Grained_Behavior_Analysis_at_the_ICCVW_2025_paper.pdf#page=5">
+          <img src="images/publications/abaw-annotations.jpg" width="640" height="480" loading="lazy" alt="A two-dimensional histogram of arousal versus valence in the ABAW emotion annotations.">
+          <span>Fig. 1. Valence and arousal annotations <svg class="icon" aria-hidden="true"><use href="#expand"/></svg></span>
+        </a>
+        <div class="paper-text">
+          <div class="venue">ICCV Workshops 2025</div>
           <h3><a href="https://doi.org/10.1109/ICCVW69036.2025.00006">From Emotions to Violence: Multimodal Fine-Grained Behavior Analysis at the 9th ABAW</a></h3>
           <p class="authors">D. Kollias, S. Zafeiriou, I. Kotsia, G. Slabaugh, <strong>D. C. Senadeera</strong>, J. Zheng, K. K. K. Yadav, C. Shao, G. Hu</p>
           <p>We describe the tasks, datasets and evaluation methods used to compare systems for recognising emotion and detecting violence in the wild.</p>
@@ -149,8 +161,12 @@
       </article>
 
       <article class="paper" id="dvd">
-        <div class="venue">arXiv 2025 <span>Preprint</span></div>
-        <div>
+        <a class="paper-figure" href="images/publications/dvd-sources.webp" data-source="https://arxiv.org/pdf/2506.05372#page=5">
+          <img src="images/publications/dvd-sources.webp" width="659" height="642" loading="lazy" alt="A pie chart of camera sources in DVD. Mobile phones account for 45.8% of the footage and CCTV for 19.6%.">
+          <span>Fig. 2. DVD footage sources <svg class="icon" aria-hidden="true"><use href="#expand"/></svg></span>
+        </a>
+        <div class="paper-text">
+          <div class="venue">arXiv 2025 <span>Preprint</span></div>
           <h3><a href="https://arxiv.org/abs/2506.05372">DVD: A Comprehensive Dataset for Advancing Violence Detection in Real-World Scenarios</a></h3>
           <p class="authors">Dimitrios Kollias, <strong>Damith C. Senadeera</strong> et al.</p>
           <p>DVD contains 500 videos and 2.7 million frames. Frame-level annotations make it possible to study when a violent event starts and ends across different cameras and lighting conditions.</p>
@@ -161,40 +177,51 @@
       </article>
 
       <article class="paper" id="cue-net" data-first>
-        <div class="venue">CVPR Workshops 2024 <span class="oral"><svg class="icon" aria-hidden="true"><use href="#mic"/></svg>Oral</span></div>
-        <div>
+        <a class="paper-figure" href="images/publications/cue_net_diagram.png" data-source="https://openaccess.thecvf.com/content/CVPR2024W/ABAW/papers/Senadeera_CUE-Net_Violence_Detection_Video_Analytics_with_Spatial_Cropping_Enhanced_UniformerV2_CVPRW_2024_paper.pdf#page=4">
+          <img src="images/publications/cue_net_diagram.png" width="2600" height="838" loading="lazy" alt="Spatial cropping and a 3D convolutional backbone feed local and global UniBlocks and a final fusion block.">
+          <span>Fig. 2. CUE-Net architecture <svg class="icon" aria-hidden="true"><use href="#expand"/></svg></span>
+        </a>
+        <div class="paper-text">
+          <div class="venue">CVPR Workshops 2024 <span class="oral"><svg class="icon" aria-hidden="true"><use href="#mic"/></svg>Oral</span></div>
           <h3><a href="https://doi.org/10.1109/CVPRW63382.2024.00493">CUE-Net: Violence Detection Video Analytics with Spatial Cropping, Enhanced UniformerV2 and Modified Efficient Additive Attention</a></h3>
           <p class="authors"><strong>Damith C. Senadeera</strong> et al.</p>
           <p>CUE-Net analyses cropped regions alongside the full video frame to recognise actions involving distant or partially obscured people.</p>
           <div class="links">
             <a href="https://openaccess.thecvf.com/content/CVPR2024W/ABAW/papers/Senadeera_CUE-Net_Violence_Detection_Video_Analytics_with_Spatial_Cropping_Enhanced_UniformerV2_CVPRW_2024_paper.pdf"><svg class="icon" aria-hidden="true"><use href="#file"/></svg>Paper</a>
             <a href="https://github.com/damith92/CUENet"><span class="github" aria-hidden="true"></span>Code</a>
-            <a href="images/publications/cue_net_diagram.png">Model diagram<svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
           </div>
         </div>
       </article>
 
       <article class="paper" id="prompt-tuning" data-first>
-        <div class="venue">arXiv 2022 <span>Preprint</span></div>
-        <div>
+        <a class="paper-figure" href="images/publications/prompt_tuning_diagram.png" data-source="https://arxiv.org/pdf/2212.02924#page=2">
+          <img src="images/publications/prompt_tuning_diagram.png" width="892" height="672" loading="lazy" alt="The proposed T5 model adds soft prompts to both the encoder and decoder, compared with encoder-only tuning.">
+          <span>Fig. 2. T5 prompt tuning architecture <svg class="icon" aria-hidden="true"><use href="#expand"/></svg></span>
+        </a>
+        <div class="paper-text">
+          <div class="venue">arXiv 2022 <span>Preprint</span></div>
           <h3><a href="https://arxiv.org/abs/2212.02924">Controlled Text Generation using T5 based Encoder-Decoder Soft Prompt Tuning and Analysis of the Utility of Generated Text in AI</a></h3>
           <p class="authors"><strong>Damith C. Senadeera</strong>, Julia Ive</p>
           <p>We tuned prompts at both ends of a T5 model to control sentiment, then tested how well a classifier could learn from the generated text.</p>
           <div class="links">
             <a href="https://arxiv.org/pdf/2212.02924"><svg class="icon" aria-hidden="true"><use href="#file"/></svg>Paper</a>
             <a href="https://github.com/damith92/T5_encoder_decoder_prompt_tuning_for_text_generation"><span class="github" aria-hidden="true"></span>Code</a>
-            <a href="images/publications/prompt_tuning_diagram.png">Model diagram<svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
           </div>
         </div>
       </article>
 
       <article class="paper" id="demographics">
-        <div class="venue">Procedia Computer Science 2018</div>
-        <div>
+        <a class="paper-figure" href="images/publications/demographics-workflow.jpg" data-source="https://www.sciencedirect.com/science/article/pii/S187705091832218X/pdf#page=5">
+          <img src="images/publications/demographics-workflow.jpg" width="1007" height="404" loading="lazy" alt="RapidMiner workflow for processing the training and test sets, fitting a classifier and assigning labels.">
+          <span>Fig. 2. Model training and labelling <svg class="icon" aria-hidden="true"><use href="#expand"/></svg></span>
+        </a>
+        <div class="paper-text">
+          <div class="venue">Procedia Computer Science 2018</div>
           <h3><a href="https://doi.org/10.1016/j.procs.2018.10.509">Demographics Analysis of Twitter Users who Tweeted on Psychological Articles and Tweets Analysis</a></h3>
           <p class="authors">Sajeev Udayakumar, <strong>Damith C. Senadeera</strong>, Selvaraj Yamunarani, Jin-Cheon Na</p>
           <p>We studied who shared psychology research on Twitter and which words appeared most often in the discussions.</p>
           <div class="links">
+            <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a>
             <a href="https://doi.org/10.1016/j.procs.2018.10.509">Publisher<svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
           </div>
         </div>
@@ -212,7 +239,7 @@
         <div>
           <h3>Junior Research Fellow in Medical AI</h3>
           <p class="institution"><a href="https://nilocas.com/">Nilocas AI</a>, London</p>
-          <p>I develop sequence models for non-invasive screening research. I compare how well different models recognise patterns in heart sound recordings and examine which parts of each heartbeat influence their predictions. I also built a reproducible validation pipeline to track experiments and assess recording quality.</p>
+          <p>I research deep learning architectures that combine acoustic and vibration signals to help detect coronary artery disease non-invasively. I study which parts of each heartbeat influence the models’ predictions and have built a reproducible pipeline to compare models, track experiments and assess signal quality.</p>
         </div>
       </div>
       <div class="entry">
@@ -220,7 +247,7 @@
         <div>
           <h3>Doctoral Researcher in Computer Science</h3>
           <p class="institution">Digital Environment Research Institute, Queen Mary University of London</p>
-          <p>My EPSRC-funded PhD focuses on video understanding with selective state space models. I study when visual context can help a model interpret audio and what happens when sound is noisy or missing. I train models in PyTorch on Isambard-AI and QMUL’s Andrena cluster.</p>
+          <p>My EPSRC-funded PhD focuses on efficient architectures for multimodal violence detection. I use selective state space models to study how visual context can guide audio processing and how these models perform when sound is noisy or missing. I train models in PyTorch on Isambard-AI and QMUL’s Andrena cluster.</p>
           <p>My supervisors are <a href="https://www.qmul.ac.uk/eecs/people/profiles/slabaughgreg.html">Gregory Slabaugh</a> and <a href="https://sites.google.com/view/dimitrioskollias/">Dimitrios Kollias</a>.</p>
         </div>
       </div>
@@ -298,6 +325,21 @@
       </div>
     </section>
   </main>
+  <dialog id="figure-viewer" aria-labelledby="figure-heading">
+    <div class="viewer-bar">
+      <h2 id="figure-heading"></h2>
+      <form method="dialog">
+        <button class="icon-button" type="submit" aria-label="Close figure" autofocus>
+          <svg class="icon" aria-hidden="true"><use href="#close"/></svg>
+        </button>
+      </form>
+    </div>
+    <div class="figure-content"></div>
+    <div class="viewer-bar">
+      <a class="original">Full-size image</a>
+      <a class="source">View in paper <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+    </div>
+  </dialog>
   <footer>
     <div class="wrap footer-inner">
       <div>

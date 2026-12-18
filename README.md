@@ -24,7 +24,7 @@ git remote -v
 The branch should be `master` and the remote should point to `damith92/damith92.github.io`. Stage the profile changes and review the summary. The command below includes the replacement of the old 404 page.
 
 ```powershell
-git add -- .github/workflows/jekyll-gh-pages.yml README.md _config.yml _pages _publications index.html assets/css/profile.css assets/js/profile.js assets/fonts/inter-LICENSE.txt assets/fonts/inter-latin.woff2 images/ds.svg images/profile.jpg images/publications/avis-mamba.webp files/Damith_Senadeera_CV.pdf
+git add -- .github/workflows/jekyll-gh-pages.yml README.md _config.yml _pages _publications index.html assets/css/profile.css assets/js/profile.js assets/fonts/inter-LICENSE.txt assets/fonts/inter-latin.woff2 images/ds.svg images/profile.jpg images/publications files/Damith_Senadeera_CV.pdf
 git diff --cached --stat
 git diff --cached --check
 ```
@@ -47,8 +47,8 @@ git push origin master
 | --- | --- |
 | Bio and availability | Edit the section with `id="about"` in `index.html`. When the search ends, remove the paragraph with `class="available"` and update the footer. |
 | Role or affiliation | Update the experience and education sections, the metadata at the top of the page, and the short profile in `_config.yml`. |
-| Papers | Copy an entire `<article class="paper">` block in the publications section. Give it a unique ID and update the title, authors, venue, summary and links. Use `data-first` for first-author papers. A revised preprint and its conference version share a single entry. |
-| WACV | The featured article has `id="avis-mamba"`. Once the proceedings are online, update the links and change the acceptance text to match the published record. The illustration is conceptual. |
+| Papers | Copy an entire `<article class="paper">` block in the publications section. Give it a unique ID and update the title, authors, venue, summary and links. Use `data-first` for first-author papers. Save the figure in `images/publications/`. Set the image link, dimensions, alt text and caption, and point `data-source` to the PDF page with the figure. Use a single entry for a preprint and its conference version. |
+| WACV | The featured article has `id="avis-mamba"`. Once the proceedings are online, update the links and change the acceptance text to match the published record. The image is Figure 2 from the paper. |
 | Portrait | Replace `images/profile.jpg` with a square JPEG. |
 | Public CV | Export the updated Word CV as `files/Damith_Senadeera_CV.pdf`. Remove private details such as a personal mobile number from the public copy before exporting. Keep the original editable CV outside the repository. |
 | Appearance and controls | Edit `assets/css/profile.css` and `assets/js/profile.js`. The primary content works with JavaScript disabled. |

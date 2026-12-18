@@ -80,3 +80,27 @@ function highlightSection() {
 highlightSection();
 window.addEventListener('scroll', highlightSection, { passive: true });
 window.addEventListener('resize', highlightSection);
+
+// A direct link to the image still works when a browser lacks dialog support.
+const viewer = document.querySelector('#figure-viewer');
+if (viewer?.showModal) {
+  for (const link of document.querySelectorAll('.paper-figure')) {
+    link.setAttribute('aria-haspopup', 'dialog');
+    link.addEventListener('click', event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      const image = link.querySelector('img').cloneNode();
+      image.loading = 'eager';
+      image.removeAttribute('width');
+      image.removeAttribute('height');
+      viewer.querySelector('.figure-content').replaceChildren(image);
+      viewer.querySelector('h2').textContent = link.querySelector('span').textContent;
+      viewer.querySelector('.original').href = link.href;
+      viewer.querySelector('.source').href = link.dataset.source;
+      viewer.showModal();
+    });
+  }
+  viewer.addEventListener('click', event => {
+    if (event.target === viewer) viewer.close();
+  });
+}
