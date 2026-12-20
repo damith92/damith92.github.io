@@ -287,7 +287,7 @@ summary { width: fit-content; color: var(--accent); padding: 1rem 0 .25rem; font
 details h3, .service h3 { font-size: 1.1rem; }
 .service .entry { padding-block: 1rem; }
 .service .entry p { margin-top: 0; }
-.awards-list { display: grid; gap: .8rem; margin: 0; padding: 0; list-style: none; }
+.awards-list, .teaching-list { display: grid; gap: .8rem; margin: 0; padding: 0; list-style: none; }
 .awards-list li { display: grid; grid-template-columns: 4ch 1fr; gap: 1rem; }
 .awards-list time { color: var(--accent); font-weight: 600; font-variant-numeric: tabular-nums; }
 footer { background: var(--tint); padding-block: 3.5rem; }

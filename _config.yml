@@ -123,6 +123,9 @@ include:
   - _pages
   - files
 exclude:
+  # Keep local CV drafts, older versions and workspace notes out of the site.
+  - CVs
+  - AGENTS.md
   # Keep the old template examples out of the published site.
   - _pages/archive-layout-with-content.md
   - _pages/category-archive.html

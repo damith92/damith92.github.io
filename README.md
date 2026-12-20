@@ -54,7 +54,7 @@ git push origin master
 | Papers | Copy an entire `<article class="paper">` block in the publications section. Give it a unique ID and update the title, authors, venue, summary and links. Use `data-first` for first-author papers. Save the figure in `images/publications/`. Set the image link, dimensions, alt text and caption, and point `data-source` to the PDF page with the figure. Use a single entry for a preprint and its conference version. |
 | WACV | The featured article has `id="avis-mamba"`. After the conference, update the highlighted sentence in the bio and the acceptance link in the article. The image is Figure 2 from the paper. |
 | Portrait | Replace `images/profile.jpg` with a square JPEG. |
-| Public CV | Export the updated Word CV as `files/Damith_Senadeera_CV.pdf`. Remove private details such as a personal mobile number from the public copy before exporting. Keep the original editable CV outside the repository. |
+| Public CV | Keep the editable Word file and PDF in `CVs/Latest/` and previous versions in `CVs/Archive/`. Git and Jekyll ignore the local `CVs/` folder. After checking the PDF for private details, run `Copy-Item -LiteralPath CVs/Latest/Damith_Senadeera_CV.pdf -Destination files/Damith_Senadeera_CV.pdf` and stage only the public copy with `git add -- files/Damith_Senadeera_CV.pdf`. |
 | Appearance and controls | Edit `assets/css/profile.css` and `assets/js/profile.js`. The primary content works with JavaScript disabled. |
 
 The files in `_pages` and `_publications` preserve older URLs, including `/about/`, `/resume/`, `/cv/`, `/publications/` and the older individual paper links. Keep their target anchors when moving sections. The direct PDF path belongs to the PDF itself.
